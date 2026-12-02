@@ -31,10 +31,11 @@ chart:
 series: []
 update:
   cadence: yearly
-  last_checked: '2026-11-09'
-  notes: 'Figures are read from the project''s yearly announcements and the GEBCO grid release pages. The project''s
-    own site, seabed2030.org, could not be fetched in this run, so no figure was taken from its home page; check
-    its news page first on the next run and replace the newest year there if it differs. Announcements have come
+  last_checked: '2026-12-02'
+  notes: 'Figures are read from the project''s yearly announcements and the GEBCO grid release pages. On 2 December
+    2026 the project''s own news post on the 2026 update (https://seabed2030.org/?p=3108) was opened: it gives 28.7
+    per cent for the 2026 GEBCO Grid, the same as the IHO release, but dates the post 20 April 2026 where the IHO
+    page gives 28 April; the IHO date is kept. Announcements have come
     between April and June (2020 on 21 June, 2022 on 29 June, 2023 on 6 June, 2024 and 2025 on 21 June, 2026 on
     28 April). Terms: seabed2030.org gives a copyright line of "Copyright © 2020-2026, Seabed 2030 Project" and
     no licence or attribution condition for its data; its disclaimer says the data is not for navigation or for any
