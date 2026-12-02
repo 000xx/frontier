@@ -40,7 +40,9 @@ update:
     values match the global table in GPEI''s January 2019 PDF (416, 359, 74, 37, 22). The 2018 value of 33 comes from
     OWID only, because the PDF header could not be read reliably for that year. The 2025 value (52) and the 2026 value
     (58) are still our sums of the GPEI country counts on the "Polio this week" page, as of 4 October 2026; the 2025
-    figure is labelled full-year on that page. No source opened prints a global full-year 2025 total. cVDPV
+    figure is labelled full-year on that page. The page read on 2 December 2026 (country updates as of 25 November
+    2026) gives Pakistan 9 cases in 2026 (most recent 16 October) but has no Afghanistan entry, so no new global sum
+    could be made and the 2026 value was left as of 4 October. No source opened prints a global full-year 2025 total. cVDPV
     observations: 2016 to 2023 are our sums of the VDPV1, VDPV2 and VDPV3 World columns in OWID''s export of WHO
     data, which OWID describes as the total across all three strains. 2024 (319) is the full-year total printed in
     the WHO statement of 28 July 2025. A Statista chart text gave 562 for 2024; it conflicts with the WHO figure and
