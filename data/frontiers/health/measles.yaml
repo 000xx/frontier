@@ -111,6 +111,18 @@ update:
     reported-case series is not WHO''s modelled estimate (about 11 million infections in 2024); the frontier stores the
     reported counts only. The terms are WHO''s data terms (public health use, credit WHO).'
 events:
+- date: '2026-11-27'
+  kind: setback
+  title: WHO estimates about 72 000 measles deaths and nearly 10 million infections in 2025
+  why_it_matters: Deaths are at a record low in WHO's modelling, but first-dose coverage stalled at 84 per cent and
+    eleven outbreaks hit countries previously declared measles-free, so the fall in deaths rests on fragile ground.
+  url: https://www.paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress
+- date: '2026-11-17'
+  kind: setback
+  title: Bolivia, Mexico and the United States lose measles elimination status
+  why_it_matters: PAHO's verification commission found that one virus lineage had circulated in each country for at
+    least a year, so measles counts as endemic there again, adding to Canada's loss of status a year earlier.
+  url: https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards
 - date: '2026-07-21'
   kind: milestone
   title: UNICEF and WHO report 84% first-dose measles coverage for 2025
