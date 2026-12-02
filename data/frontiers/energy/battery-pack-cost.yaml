@@ -25,8 +25,9 @@ chart:
 series: []
 update:
   cadence: yearly
-  last_checked: '2026-11-09'
-  notes: 'BNEF publishes its battery price survey once a year, in early to mid December. Check whether a new press release
+  last_checked: '2026-12-02'
+  notes: 'BNEF publishes its battery price survey once a year, in early to mid December. On 2 December 2026 the 2026 survey
+    was not yet out (BNEF''s survey page still showed the 9 December 2025 release). Check whether a new press release
     has appeared; if so, add its year and do not change earlier years unless the new release restates them, and record
     any restatement in the observation note. The full survey, with chemistry, region and segment breakdowns, is paywalled.
     Only figures stated in public BNEF pages are used here. Not yet sourced: values before 2019 (the 2021 release gives
