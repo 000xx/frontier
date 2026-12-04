@@ -528,7 +528,7 @@ number,prize,status,status_last_update,informal_status,informal_last_update,form
 527,no,proved,2025-09-08,proved,2025-09-08,unformalized,,no,analysis;probability,
 528,no,open,2025-08-31,open,2025-08-31,unformalized,,no,geometry,
 529,no,open,2025-08-31,open,2025-08-31,unformalized,,no,geometry;probability,
-530,no,open,2025-08-31,open,2025-08-31,unformalized,,no,number theory;sidon sets,
+530,no,open,2025-08-31,open,2025-08-31,unformalized,,yes,number theory;sidon sets,
 531,no,open,2025-08-31,open,2025-08-31,unformalized,,no,number theory;ramsey theory,
 532,no,proved (Lean),2026-01-31,proved,2026-01-31,Lean,2026-01-31,yes,number theory;ramsey theory,
 533,no,disproved (Lean),2026-08-23,disproved,2026-01-26,Lean,2026-08-23,yes,graph theory,
