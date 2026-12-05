@@ -28,7 +28,7 @@ series:
   label: All submissions
 update:
   cadence: monthly
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-05'
   notes: 'Observations are yearly sums of the monthly CSV. The fetcher adds each calendar year once it has twelve months.
     Still to add: the reading list, and a check of arXiv''s terms of use (the copyright and terms pages were not opened).'
 sources:
@@ -97,4 +97,4 @@ observations:
 - {date: '2023', series: all, value: 208493, source: arxiv-monthly-csv}
 - {date: '2024', series: all, value: 244031, source: arxiv-monthly-csv}
 - {date: '2025', series: all, value: 284486, source: arxiv-monthly-csv}
-- {date: '2026', series: all, value: 350767, source: arxiv-monthly-csv}
+- {date: '2026', series: all, value: 361036, source: arxiv-monthly-csv}
