@@ -38,7 +38,7 @@ series:
   label: Best open-weights model
 update:
   cadence: weekly
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-06'
   notes: 'Records are rebuilt automatically each day from Epoch''s file by scripts/fetchers/epoch_eci.py;
     do not edit them by hand. Status confirmed is used because the scores are computed by Epoch, an independent
     research organisation, not announced by the model developers; some of the underlying benchmark results
@@ -63,45 +63,45 @@ sources:
   notes: States that Epoch's data is free to use, distribute and reproduce with credit, under CC BY.
 records:
 - date: '2023-02-24'
-  value: 101.68
+  value: 101.9
   series: all-models
   holder: LLaMA-65B
-  conditions: Epoch interval 93.11 to 109.03; developer Meta AI; open weights
+  conditions: Epoch interval 94.02 to 108.99; developer Meta AI; open weights
   status: confirmed
   source: epoch-eci
 - date: '2023-03-14'
-  value: 121.59
+  value: 121.63
   series: all-models
   holder: GPT-4 (Mar 2023)
-  conditions: Epoch interval 117.75 to 125.11; developer OpenAI; closed weights
+  conditions: Epoch interval 117.88 to 124.97; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2024-01-25'
-  value: 124.74
+  value: 124.8
   series: all-models
   holder: GPT-4 Turbo (Nov 2023)
-  conditions: Epoch interval 121.38 to 127.73; developer OpenAI; closed weights
+  conditions: Epoch interval 121.62 to 127.83; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2024-02-29'
-  value: 125.58
+  value: 125.6
   series: all-models
   holder: Claude 3 Opus
-  conditions: Epoch interval 122.68 to 128.25; developer Anthropic; closed weights
+  conditions: Epoch interval 122.73 to 128.19; developer Anthropic; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2024-04-09'
-  value: 125.83
+  value: 125.91
   series: all-models
   holder: GPT-4 Turbo (Apr 2024)
-  conditions: Epoch interval 122.73 to 128.72; developer OpenAI; closed weights
+  conditions: Epoch interval 122.95 to 128.7; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2024-05-13'
-  value: 128.14
+  value: 128.11
   series: all-models
   holder: GPT-4o (May 2024)
-  conditions: Epoch interval 125.37 to 130.69; developer OpenAI; closed weights
+  conditions: Epoch interval 125.42 to 130.67; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2024-06-20'
@@ -115,35 +115,35 @@ records:
   value: 135.27
   series: all-models
   holder: o1-mini
-  conditions: Epoch interval 133.11 to 137.26; developer OpenAI; closed weights
+  conditions: Epoch interval 133.09 to 137.34; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2024-12-17'
-  value: 141.18
+  value: 141.17
   series: all-models
   holder: o1
-  conditions: Epoch interval 139.53 to 142.77; developer OpenAI; closed weights
+  conditions: Epoch interval 139.55 to 142.74; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2025-03-31'
-  value: 143.97
+  value: 143.95
   series: all-models
   holder: Gemini 2.5 Pro (Mar 2025)
-  conditions: Epoch interval 142.03 to 145.95; developer Google DeepMind; closed weights
+  conditions: Epoch interval 141.97 to 145.9; developer Google DeepMind; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2025-04-16'
-  value: 147.06
+  value: 147.03
   series: all-models
   holder: o3
-  conditions: Epoch interval 145.64 to 148.53; developer OpenAI; closed weights
+  conditions: Epoch interval 145.53 to 148.52; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2025-06-10'
-  value: 147.46
+  value: 147.43
   series: all-models
   holder: o3-pro
-  conditions: Epoch interval 145.65 to 149.21; developer OpenAI; closed weights
+  conditions: Epoch interval 145.58 to 149.35; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2025-08-07'
@@ -154,241 +154,241 @@ records:
   status: confirmed
   source: epoch-eci
 - date: '2025-10-07'
-  value: 151.29
+  value: 151.33
   series: all-models
   holder: GPT-5 Pro
-  conditions: Epoch interval 149.38 to 153.29; developer OpenAI; closed weights
+  conditions: Epoch interval 149.46 to 153.31; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2025-11-18'
-  value: 153.03
+  value: 152.99
   series: all-models
   holder: Gemini 3 Pro
-  conditions: Epoch interval 151.46 to 154.65; developer Google DeepMind; closed weights
+  conditions: Epoch interval 151.36 to 154.7; developer Google DeepMind; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2025-12-11'
-  value: 157.36
+  value: 157.33
   series: all-models
   holder: GPT-5.2 Pro
-  conditions: Epoch interval 155.12 to 159.9; developer OpenAI; closed weights
+  conditions: Epoch interval 155.02 to 159.87; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2026-03-05'
-  value: 160.3
+  value: 160.19
   series: all-models
   holder: GPT-5.4 Pro
-  conditions: Epoch interval 157.95 to 162.91; developer OpenAI; closed weights
+  conditions: Epoch interval 157.76 to 162.9; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2026-04-23'
-  value: 162.78
+  value: 162.69
   series: all-models
   holder: GPT-5.5 Pro
-  conditions: Epoch interval 160.16 to 165.71; developer OpenAI; closed weights
+  conditions: Epoch interval 160.06 to 165.56; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2026-06-09'
-  value: 164.12
+  value: 163.93
   series: all-models
   holder: Claude Fable 5
-  conditions: Epoch interval 161.77 to 166.72; developer Anthropic; closed weights
+  conditions: Epoch interval 161.53 to 166.54; developer Anthropic; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2026-07-24'
-  value: 164.63
+  value: 164.41
   series: all-models
   holder: Claude Opus 5
-  conditions: Epoch interval 162.16 to 167.33; developer Anthropic; closed weights
+  conditions: Epoch interval 161.98 to 167.07; developer Anthropic; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2026-09-01'
-  value: 166.94
+  value: 166.71
   series: all-models
   holder: Claude Fable 5.1
-  conditions: Epoch interval 164.28 to 169.86; developer Anthropic; closed weights
+  conditions: Epoch interval 164.08 to 169.58; developer Anthropic; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2026-09-03'
-  value: 169.09
+  value: 168.87
   series: all-models
   holder: GPT-6 Astra
-  conditions: Epoch interval 166.22 to 172.36; developer OpenAI; closed weights
+  conditions: Epoch interval 166.01 to 171.94; developer OpenAI; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2026-11-09'
-  value: 173.16
+  value: 172.87
   series: all-models
   holder: Claude Fable 5.2
-  conditions: Epoch interval 169.73 to 176.88; developer Anthropic; closed weights
+  conditions: Epoch interval 169.46 to 176.52; developer Anthropic; closed weights
   status: confirmed
   source: epoch-eci
 - date: '2023-02-24'
-  value: 101.68
+  value: 101.9
   series: open-weights
   holder: LLaMA-65B
-  conditions: Epoch interval 93.11 to 109.03; developer Meta AI; open weights
+  conditions: Epoch interval 94.02 to 108.99; developer Meta AI; open weights
   status: confirmed
   source: epoch-eci
 - date: '2023-07-18'
-  value: 105.81
+  value: 105.95
   series: open-weights
   holder: Llama 2-70B
-  conditions: Epoch interval 99.73 to 111.28; developer Meta AI; open weights
+  conditions: Epoch interval 100.05 to 111.31; developer Meta AI; open weights
   status: confirmed
   source: epoch-eci
 - date: '2023-07-20'
-  value: 109.59
+  value: 109.7
   series: open-weights
   holder: Stable Beluga 2
-  conditions: Epoch interval 102.07 to 116.37; developer Stability AI; open weights
+  conditions: Epoch interval 102.7 to 116.19; developer Stability AI; open weights
   status: confirmed
   source: epoch-eci
 - date: '2023-12-11'
-  value: 113.27
+  value: 113.35
   series: open-weights
   holder: Mixtral 8x7B
-  conditions: Epoch interval 108.23 to 117.63; developer Mistral AI; open weights
+  conditions: Epoch interval 108.5 to 117.74; developer Mistral AI; open weights
   status: confirmed
   source: epoch-eci
 - date: '2024-04-17'
-  value: 118.74
+  value: 118.79
   series: open-weights
   holder: Mixtral 8x22B
-  conditions: Epoch interval 114.49 to 122.43; developer Mistral AI; open weights
+  conditions: Epoch interval 114.4 to 122.52; developer Mistral AI; open weights
   status: confirmed
   source: epoch-eci
 - date: '2024-04-18'
-  value: 121.35
+  value: 121.4
   series: open-weights
   holder: Llama 3-70B
-  conditions: Epoch interval 117.55 to 124.83; developer Meta AI; open weights
+  conditions: Epoch interval 117.61 to 124.69; developer Meta AI; open weights
   status: confirmed
   source: epoch-eci
 - date: '2024-06-07'
-  value: 122.36
+  value: 122.41
   series: open-weights
   holder: Qwen2-72B
-  conditions: Epoch interval 118.6 to 125.69; developer Alibaba; open weights
+  conditions: Epoch interval 118.79 to 125.59; developer Alibaba; open weights
   status: confirmed
   source: epoch-eci
 - date: '2024-07-23'
-  value: 127.89
+  value: 127.92
   series: open-weights
   holder: Llama 3.1-405B
-  conditions: Epoch interval 124.95 to 130.53; developer Meta AI; open weights
+  conditions: Epoch interval 125.11 to 130.54; developer Meta AI; open weights
   status: confirmed
   source: epoch-eci
 - date: '2024-12-12'
-  value: 129.24
+  value: 129.29
   series: open-weights
   holder: Phi-4
-  conditions: Epoch interval 126.22 to 131.92; developer Microsoft Research; open weights
+  conditions: Epoch interval 126.27 to 132.05; developer Microsoft Research; open weights
   status: confirmed
   source: epoch-eci
 - date: '2024-12-26'
-  value: 131.65
+  value: 131.64
   series: open-weights
   holder: DeepSeek-V3
-  conditions: Epoch interval 129.05 to 133.96; developer DeepSeek; open weights
+  conditions: Epoch interval 129.14 to 134.03; developer DeepSeek; open weights
   status: confirmed
   source: epoch-eci
 - date: '2025-01-20'
-  value: 138.56
+  value: 138.57
   series: open-weights
   holder: DeepSeek-R1
-  conditions: Epoch interval 136.7 to 140.31; developer DeepSeek; open weights
+  conditions: Epoch interval 136.65 to 140.38; developer DeepSeek; open weights
   status: confirmed
   source: epoch-eci
 - date: '2025-05-28'
-  value: 140.7
+  value: 140.68
   series: open-weights
   holder: DeepSeek-R1 (May 2025)
-  conditions: Epoch interval 138.94 to 142.43; developer DeepSeek; open weights
+  conditions: Epoch interval 138.91 to 142.43; developer DeepSeek; open weights
   status: confirmed
   source: epoch-eci
 - date: '2025-07-12'
-  value: 141.23
+  value: 141.2
   series: open-weights
   holder: Kimi K2 (Jul 2025)
-  conditions: Epoch interval 138.42 to 143.82; developer Moonshot; open weights
+  conditions: Epoch interval 138.2 to 143.91; developer Moonshot; open weights
   status: confirmed
   source: epoch-eci
 - date: '2025-07-25'
   value: 143.27
   series: open-weights
   holder: Qwen3-235B-A22B-Thinking (Jul 2025)
-  conditions: Epoch interval 141.36 to 145.15; developer Alibaba; open weights
+  conditions: Epoch interval 141.37 to 145.13; developer Alibaba; open weights
   status: confirmed
   source: epoch-eci
 - date: '2025-09-29'
-  value: 144.42
+  value: 144.4
   series: open-weights
   holder: DeepSeek-V3.2-Exp
-  conditions: Epoch interval 142.14 to 146.77; developer DeepSeek; open weights
+  conditions: Epoch interval 142.12 to 146.79; developer DeepSeek; open weights
   status: confirmed
   source: epoch-eci
 - date: '2025-11-06'
-  value: 145.47
+  value: 145.44
   series: open-weights
   holder: Kimi K2 Thinking
-  conditions: Epoch interval 143.69 to 147.25; developer Moonshot; open weights
+  conditions: Epoch interval 143.6 to 147.27; developer Moonshot; open weights
   status: confirmed
   source: epoch-eci
 - date: '2025-12-01'
-  value: 146.24
+  value: 146.21
   series: open-weights
   holder: DeepSeek-V3.2
-  conditions: Epoch interval 144.74 to 147.68; developer DeepSeek; open weights
+  conditions: Epoch interval 144.71 to 147.69; developer DeepSeek; open weights
   status: confirmed
   source: epoch-eci
 - date: '2026-01-27'
-  value: 148.79
+  value: 148.77
   series: open-weights
   holder: Kimi K2.5
-  conditions: Epoch interval 147.32 to 150.3; developer Moonshot; open weights
+  conditions: Epoch interval 147.23 to 150.39; developer Moonshot; open weights
   status: confirmed
   source: epoch-eci
 - date: '2026-04-07'
-  value: 150.71
+  value: 150.63
   series: open-weights
   holder: GLM-5.1
-  conditions: Epoch interval 148.73 to 152.7; developer Z.ai (Zhipu AI); open weights
+  conditions: Epoch interval 148.59 to 152.65; developer Z.ai (Zhipu AI); open weights
   status: confirmed
   source: epoch-eci
 - date: '2026-04-20'
-  value: 151.74
+  value: 151.72
   series: open-weights
   holder: Kimi K2.6
-  conditions: Epoch interval 150.01 to 153.54; developer Moonshot; open weights
+  conditions: Epoch interval 149.97 to 153.55; developer Moonshot; open weights
   status: confirmed
   source: epoch-eci
 - date: '2026-06-16'
-  value: 153.05
+  value: 153.02
   series: open-weights
   holder: GLM-5.2
-  conditions: Epoch interval 151.4 to 154.83; developer Z.ai (Zhipu AI); open weights
+  conditions: Epoch interval 151.34 to 154.82; developer Z.ai (Zhipu AI); open weights
   status: confirmed
   source: epoch-eci
 - date: '2026-07-16'
-  value: 158.55
+  value: 158.37
   series: open-weights
   holder: Kimi K3
-  conditions: Epoch interval 156.6 to 160.68; developer Moonshot; open weights
+  conditions: Epoch interval 156.41 to 160.48; developer Moonshot; open weights
   status: confirmed
   source: epoch-eci
 - date: '2026-10-17'
-  value: 159.39
+  value: 159.23
   series: open-weights
   holder: DeepSeek V4.1 Flash 1017
-  conditions: Epoch interval 157.16 to 161.82; developer DeepSeek; open weights
+  conditions: Epoch interval 157.07 to 161.6; developer DeepSeek; open weights
   status: confirmed
   source: epoch-eci
 - date: '2026-10-23'
-  value: 161.11
+  value: 160.92
   series: open-weights
   holder: Kimi K3.1 Pro
-  conditions: Epoch interval 158.88 to 163.52; developer Moonshot; open weights
+  conditions: Epoch interval 158.72 to 163.31; developer Moonshot; open weights
   status: confirmed
   source: epoch-eci
 events: []
