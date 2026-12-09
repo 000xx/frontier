@@ -33,7 +33,7 @@ series:
   label: Circulating vaccine-derived poliovirus (cVDPV) cases
 update:
   cadence: weekly
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-09'
   notes: 'WPV1 observations: 2001 to 2023 are the World values in the CSV export of Our World in Data''s grapher
     "Reported cases of paralytic polio from wild polioviruses", which processes WHO (2024) data. The 2024 value of 99
     is the full-year total printed in WHO''s Polio IHR Emergency Committee statement of 28 July 2025. The 2013 to 2017
@@ -42,7 +42,8 @@ update:
     (58) are still our sums of the GPEI country counts on the "Polio this week" page, as of 4 October 2026; the 2025
     figure is labelled full-year on that page. The page read on 2 December 2026 (country updates as of 25 November
     2026) gives Pakistan 9 cases in 2026 (most recent 16 October) but has no Afghanistan entry, so no new global sum
-    could be made and the 2026 value was left as of 4 October. No source opened prints a global full-year 2025 total. cVDPV
+    could be made and the 2026 value was left as of 4 October. The page read on 9 December 2026 (country updates as of
+    2 December 2026) gives Pakistan 10 cases in 2026 and still has no Afghanistan entry, so the 2026 value is unchanged. No source opened prints a global full-year 2025 total. cVDPV
     observations: 2016 to 2023 are our sums of the VDPV1, VDPV2 and VDPV3 World columns in OWID''s export of WHO
     data, which OWID describes as the total across all three strains. 2024 (319) is the full-year total printed in
     the WHO statement of 28 July 2025. A Statista chart text gave 562 for 2024; it conflicts with the WHO figure and
