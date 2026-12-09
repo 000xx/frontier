@@ -43,10 +43,11 @@ stages:
 - Rollout
 update:
   cadence: monthly
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-09'
   notes: 'Observations are from the World malaria report 2025, read from the WHO Global Health Observatory (see
-    data/datasets/who-malaria-estimates). The next report usually comes out in December; replace all years then,
-    not just the newest. Certified countries come from WHO''s certification list (last updated by WHO on
+    data/datasets/who-malaria-estimates). The World malaria report 2026 came out on 9 December 2026, with estimates
+    to 2025 (WHO news release: about 287 million cases and 634 000 deaths in 2025). Its estimates are not in the
+    observations yet: replace all years, not just the newest, once the Global Health Observatory carries them. Certified countries come from WHO''s certification list (last updated by WHO on
     2025-07-15); exact dates are given only where a WHO news release was opened, otherwise the year from the
     list. WHO''s list also footnotes northern Venezuela (certified June 1961) and Taiwan (China) (November 1965);
     they are outside WHO''s count of 47 countries and 1 territory and are left out of items. Not yet sourced: phase 1 and phase 2 dates for most candidates, the start dates of the RH5.1, L9LS and
@@ -989,6 +990,18 @@ candidates:
     url: https://www.who.int/news/item/24-04-2026-who-prequalifies-first-ever-malaria-treatment-for-newborns-and-infants-adds-new-diagnostic-tests
     note: Date of WHO's announcement; WHO named the product by its ingredients only.
 events:
+- date: '2026-12-09'
+  kind: dataset
+  title: World malaria report 2026 estimates 634 000 deaths and 287 million cases in 2025
+  why_it_matters: WHO says the 2025 milestones of its malaria strategy for cutting cases and deaths were missed and
+    that progress is slowing or reversing, while the money available covered under two fifths of what was needed.
+  url: https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows
+- date: '2026-12-09'
+  kind: setback
+  title: Artemisinin partial resistance now confirmed or suspected in 10 African countries
+  why_it_matters: The count rose from eight a year earlier, so the drug at the heart of standard treatment is losing
+    ground in more of the region that carries most malaria deaths.
+  url: https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows
 - date: '2026-10-27'
   kind: milestone
   title: Novartis files ganaplacide-lumefantrine with US regulators, who grant priority review
