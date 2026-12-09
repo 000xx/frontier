@@ -25,7 +25,7 @@ chart:
   primary: problem-list
 update:
   cadence: weekly
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-08'
   notes: Items come from scripts/import_erdos_problems.py. AI involvement comes from the AI-contributions
     wiki, which was frozen on 2026-06-30, so later AI contributions are not marked. Deliberately no solved
     count or count-over-time series, at the request implied by erdosproblems.com's 2026-10-06 change;
@@ -943,7 +943,7 @@ items:
   label: Problem 111
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/111
   source: erdos-database
 - id: '112'
@@ -994,7 +994,7 @@ items:
   label: Problem 118
   group: set theory
   status: done
-  status_detail: disproved
+  status_detail: disproved (Lean)
   url: https://www.erdosproblems.com/118
   source: erdos-database
 - id: '119'
@@ -1404,7 +1404,7 @@ items:
   label: Problem 173
   group: geometry
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/173
   source: erdos-database
 - id: '174'
@@ -2007,7 +2007,7 @@ items:
   label: Problem 252
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/252
   source: erdos-database
 - id: '253'
@@ -3214,7 +3214,7 @@ items:
   label: Problem 408
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/408
   source: erdos-database
 - id: '409'
@@ -3508,7 +3508,7 @@ items:
   label: Problem 446
   group: number theory
   status: done
-  status_detail: solved
+  status_detail: solved (Lean)
   url: https://www.erdosproblems.com/446
   source: erdos-database
 - id: '447'
@@ -5012,7 +5012,7 @@ items:
   label: Problem 643
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/643
   source: erdos-database
 - id: '644'
@@ -6721,7 +6721,7 @@ items:
   source: erdos-database
   note: 'AI wiki (as of 2026-06-30): 1(d) AI collaborating with humans, 4 May, 2026, partial.'
 - id: '867'
-  label: Problem 867
+  label: Problem 867 (consecutive-sum-free sets)
   group: additive combinatorics
   status: done
   status_detail: disproved (Lean)
@@ -6763,7 +6763,7 @@ items:
   source: erdos-database
   note: 'AI wiki (as of 2026-06-30): 1(c) AI building on literature, 5 Jan, 2026, full.'
 - id: '872'
-  label: Problem 872
+  label: Problem 872 (primitive saturation game)
   group: number theory
   status: open
   status_detail: open
@@ -6835,7 +6835,7 @@ items:
   label: Problem 881
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/881
   source: erdos-database
 - id: '882'
