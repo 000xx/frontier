@@ -29,7 +29,9 @@ series:
 update:
   cadence: quarterly
   last_checked: '2026-11-09'
-  notes: 'Five procedures are listed, from news reports read in this run. Looney''s transplant date is from the AP
+  notes: 'Six procedures are listed. The first five come from news reports read on 2026-11-09; Molly Falco''s comes from the
+    Mass General Brigham release of 23 November 2026, read on 2026-12-09, which says six patients have received the eGenesis
+    EGEN-2784 kidney under FDA expanded access (the others are not yet listed here). Looney''s transplant date is from the AP
     timeline (25 November 2024). Still open: hospital or journal reports for each case, the hospital for Towana
     Looney''s first transplant, and any procedure after Tim Andrews''s January 2025 transplant. The liveinthefuture
     scorecard was found in search but not used, because its page says its byline is "fictional".'
@@ -55,6 +57,11 @@ sources:
   url: https://www.fox9.com/news/alabama-woman-has-pig-kidney-removed-after-record-130-days
   kind: news
   notes: 'Gives the 130 days of function, the removal surgery on 4 April 2025 (NYU Langone named for that surgery), and the reason given: rejection after a recent infection and reduced anti-rejection drugs.'
+- id: mgb-falco
+  name: Mass General Brigham, eGenesis and Mass General Brigham announce first patient to surpass one year of dialysis independence following porcine kidney transplant (23 November 2026)
+  url: https://news.massgeneralbrigham.org/en/first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant
+  kind: press
+  notes: 'Hospital release. Transplant on 22 November 2025 at Massachusetts General Hospital under FDA expanded access; kidney still working and patient off dialysis one year later. Also says FDA has cleared the RESTORE phase 1/2/3 trial, expected to start in the first quarter of 2027.'
 items:
 - id: bennett-heart
   label: 'David Bennett, pig heart (University of Maryland)'
@@ -90,7 +97,19 @@ items:
   date_done: '2025-01'
   source: boston-andrews
   note: 'Month derived from the 271-day function period and the removal date; surgery date not stated in the source.'
+- id: falco-kidney
+  label: 'Molly Falco, pig kidney (Massachusetts General Hospital)'
+  status: done
+  status_detail: 'Still working and dialysis-free one year after transplant, the longest a pig kidney has worked in a living person, per the hospital (23 November 2026)'
+  date_done: '2025-11-22'
+  source: mgb-falco
+  note: 'eGenesis EGEN-2784 kidney, given under FDA expanded access.'
 events:
+- date: '2026-11-23'
+  kind: milestone
+  title: A pig kidney keeps a patient off dialysis for a full year, a new record
+  why_it_matters: The hospital says no gene-edited pig kidney has worked longer in a living person, passing the 271 days reached in 2025, and a registrational trial is due to start in 2027.
+  url: https://news.massgeneralbrigham.org/en/first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant
 - date: '2022-01-07'
   kind: milestone
   title: First genetically modified pig heart transplanted into a person
@@ -109,6 +128,6 @@ events:
 - date: '2025-10-23'
   kind: milestone
   title: Tim Andrews's pig kidney works for a record 271 days before removal
-  why_it_matters: The longest function reported in this list; the organ was removed when its function declined.
+  why_it_matters: The longest function reported at the time; the organ was removed when its function declined.
   url: https://www.boston.com/news/health/2025/10/27/new-hampshire-man-resumes-dialysis-after-record-271-days-living-with-a-pig-kidney/
 reading: []
