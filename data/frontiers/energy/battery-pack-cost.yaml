@@ -25,23 +25,29 @@ chart:
 series: []
 update:
   cadence: yearly
-  last_checked: '2026-12-02'
-  notes: 'BNEF publishes its battery price survey once a year, in early to mid December. On 2 December 2026 the 2026 survey
-    was not yet out (BNEF''s survey page still showed the 9 December 2025 release). Check whether a new press release
+  last_checked: '2026-12-09'
+  notes: 'BNEF publishes its battery price survey once a year, in early to mid December. The 2026 survey came out on
+    1 December 2026 and was added on 9 December 2026. For the next survey, check whether a new press release
     has appeared; if so, add its year and do not change earlier years unless the new release restates them, and record
     any restatement in the observation note. The full survey, with chemistry, region and segment breakdowns, is paywalled.
     Only figures stated in public BNEF pages are used here. Not yet sourced: values before 2019 (the 2021 release gives
     the 2010 figure only as "above $1,200", and the 2019 release as "above $1,100"), so the 2010 to 2018 history is missing.
     BNEF restates its series: the 2024 release gives a 20% fall from 2023, but $139 to $115 is about 17%; the 2025 release
-    gives an 8% fall from 2024, but $115 to $108 is about 6%; the 2023 release gives a 14% fall from 2022, but $151 to $139
+    gives an 8% fall from 2024, but $115 to $108 is about 6%; the 2026 release gives a 5% rise from 2025, but $108 to $117 is about 8%; the 2023 release gives a 14% fall from 2022, but $151 to $139
     is about 8%. The published figures for those years therefore appear to have been revised, and the observations keep
     each year as first published. Real or nominal basis: see the observation notes.'
 sources:
+- id: bnef-2026-press
+  name: 'BloombergNEF, Battery pack prices rise 5% to $117 per kilowatt-hour, as storage demand and policy changes push up costs (press release, 1 December 2026)'
+  url: https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/
+  kind: press
+  primary: true
+  notes: 'Headline 2026 figure, stated as a volume-weighted average and a 5% rise in real terms; the base year of the dollars
+    is not named. Page footer: "© 2026 Bloomberg Finance L.P. All rights reserved." Only the figures are stored, with this citation.'
 - id: bnef-2025-press
   name: BloombergNEF, Lithium-ion battery pack prices fall to $108/kWh despite rising metal prices (press release, 9 December 2025)
   url: https://about.bnef.com/insights/commodities/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices/
   kind: press
-  primary: true
   notes: 'Headline 2025 figure. Releases that report the survey are free to read; the full report is for BNEF clients.
     Page footer: "© 2026 Bloomberg Finance L.P. All rights reserved." The page links to Terms of Service and a Disclaimer, whose
     text was not available to us, so no reuse licence is confirmed. Only the figures are stored, with this citation.'
@@ -110,7 +116,16 @@ observations:
   value: 108
   source: bnef-2025-press
   note: Headline figures are described as volume-weighted averages (2025 blog). The 93% fall since 2010 is given in real terms. Real or nominal basis of the $108 figure not stated. The release's 8% fall from 2024 does not match $115 to $108 (about 6%), which suggests a restated 2024 value.
+- date: '2026'
+  value: 117
+  source: bnef-2026-press
+  note: Volume-weighted average, described as a 5% rise in real terms; the base year of the dollars is not named. The 5% rise does not match $108 to $117 (about 8%), which suggests a restated 2025 value; the release does not give it.
 events:
+- date: '2026-12-01'
+  kind: setback
+  title: BNEF's 2026 survey records only the second rise in average pack prices, to $117/kWh
+  why_it_matters: Pack prices went up for the first time since 2022, with stationary storage racks rising most and North American prices jumping, so the long decline now depends on metal prices and trade policy as well as on cheaper manufacturing.
+  url: https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/
 - date: '2025-12-09'
   kind: milestone
   title: BNEF's 2025 survey puts average pack prices at a new low of $108/kWh
