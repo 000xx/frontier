@@ -43,7 +43,7 @@ stages:
 - Rollout
 update:
   cadence: monthly
-  last_checked: '2026-12-09'
+  last_checked: '2026-12-11'
   notes: 'Observations are from the World malaria report 2025, read from the WHO Global Health Observatory (see
     data/datasets/who-malaria-estimates). The World malaria report 2026 came out on 9 December 2026, with estimates
     to 2025 (WHO news release: about 287 million cases and 634 000 deaths in 2025). Its estimates are not in the
@@ -136,303 +136,315 @@ sources:
 observations:
 - date: '2000'
   series: deaths
-  value: 863523
-  low: 833000
-  high: 904000
+  value: 856452
+  low: 812000
+  high: 918000
   source: who-gho-malaria-estimates
 - date: '2001'
   series: deaths
-  value: 872604
-  low: 840000
-  high: 916000
+  value: 854624
+  low: 809000
+  high: 917000
   source: who-gho-malaria-estimates
 - date: '2002'
   series: deaths
-  value: 839722
-  low: 809000
-  high: 881000
+  value: 833201
+  low: 792000
+  high: 893000
   source: who-gho-malaria-estimates
 - date: '2003'
   series: deaths
-  value: 810977
-  low: 781000
-  high: 854000
+  value: 806119
+  low: 761000
+  high: 868000
   source: who-gho-malaria-estimates
 - date: '2004'
   series: deaths
-  value: 805560
-  low: 770000
-  high: 863000
+  value: 821452
+  low: 776000
+  high: 889000
   source: who-gho-malaria-estimates
 - date: '2005'
   series: deaths
-  value: 766588
-  low: 734000
-  high: 815000
+  value: 735826
+  low: 697000
+  high: 791000
   source: who-gho-malaria-estimates
 - date: '2006'
   series: deaths
-  value: 770629
-  low: 739000
-  high: 818000
+  value: 721820
+  low: 684000
+  high: 779000
   source: who-gho-malaria-estimates
 - date: '2007'
   series: deaths
-  value: 747217
-  low: 717000
-  high: 790000
+  value: 711594
+  low: 674000
+  high: 764000
   source: who-gho-malaria-estimates
 - date: '2008'
   series: deaths
-  value: 707532
-  low: 679000
-  high: 745000
+  value: 690053
+  low: 656000
+  high: 737000
   source: who-gho-malaria-estimates
 - date: '2009'
   series: deaths
-  value: 715496
-  low: 683000
-  high: 762000
+  value: 681807
+  low: 646000
+  high: 733000
   source: who-gho-malaria-estimates
 - date: '2010'
   series: deaths
-  value: 692678
-  low: 659000
-  high: 744000
+  value: 663092
+  low: 627000
+  high: 716000
   source: who-gho-malaria-estimates
 - date: '2011'
   series: deaths
-  value: 654715
-  low: 625000
-  high: 696000
+  value: 629404
+  low: 598000
+  high: 673000
   source: who-gho-malaria-estimates
 - date: '2012'
   series: deaths
-  value: 610323
-  low: 583000
-  high: 651000
+  value: 595802
+  low: 566000
+  high: 637000
   source: who-gho-malaria-estimates
 - date: '2013'
   series: deaths
-  value: 583041
-  low: 554000
-  high: 625000
+  value: 576683
+  low: 546000
+  high: 621000
   source: who-gho-malaria-estimates
 - date: '2014'
   series: deaths
-  value: 579066
-  low: 546000
-  high: 632000
+  value: 564627
+  low: 530000
+  high: 616000
   source: who-gho-malaria-estimates
 - date: '2015'
   series: deaths
-  value: 578270
-  low: 543000
-  high: 635000
+  value: 555000
+  low: 522000
+  high: 606000
   source: who-gho-malaria-estimates
 - date: '2016'
   series: deaths
-  value: 576447
-  low: 542000
-  high: 634000
+  value: 551386
+  low: 522000
+  high: 597000
   source: who-gho-malaria-estimates
 - date: '2017'
   series: deaths
-  value: 574421
-  low: 540000
-  high: 638000
+  value: 551482
+  low: 524000
+  high: 597000
   source: who-gho-malaria-estimates
 - date: '2018'
   series: deaths
-  value: 574784
-  low: 536000
-  high: 649000
+  value: 550236
+  low: 523000
+  high: 597000
   source: who-gho-malaria-estimates
 - date: '2019'
   series: deaths
-  value: 567186
-  low: 527000
-  high: 649000
+  value: 552711
+  low: 525000
+  high: 605000
   source: who-gho-malaria-estimates
 - date: '2020'
   series: deaths
-  value: 621344
-  low: 575000
-  high: 736000
+  value: 604823
+  low: 572000
+  high: 681000
   source: who-gho-malaria-estimates
 - date: '2021'
   series: deaths
-  value: 600935
-  low: 558000
-  high: 716000
+  value: 594953
+  low: 562000
+  high: 671000
   source: who-gho-malaria-estimates
 - date: '2022'
   series: deaths
-  value: 598407
-  low: 554000
-  high: 722000
+  value: 606631
+  low: 573000
+  high: 694000
   source: who-gho-malaria-estimates
 - date: '2023'
   series: deaths
-  value: 598446
-  low: 550000
-  high: 725000
+  value: 613403
+  low: 575000
+  high: 704000
   source: who-gho-malaria-estimates
 - date: '2024'
   series: deaths
-  value: 609930
-  low: 561000
-  high: 738000
+  value: 628073
+  low: 587000
+  high: 735000
+  source: who-gho-malaria-estimates
+- date: '2025'
+  series: deaths
+  value: 634050
+  low: 591000
+  high: 753000
   source: who-gho-malaria-estimates
 - date: '2000'
   series: cases
-  value: 239469485
+  value: 239623772
   low: 224000000
   high: 258000000
   source: who-gho-malaria-estimates
 - date: '2001'
   series: cases
-  value: 246440863
-  low: 230000000
-  high: 268000000
+  value: 245867669
+  low: 229000000
+  high: 266000000
   source: who-gho-malaria-estimates
 - date: '2002'
   series: cases
-  value: 244121809
-  low: 228000000
-  high: 265000000
+  value: 243209608
+  low: 227000000
+  high: 264000000
   source: who-gho-malaria-estimates
 - date: '2003'
   series: cases
-  value: 248948936
-  low: 232000000
-  high: 272000000
+  value: 248002925
+  low: 231000000
+  high: 269000000
   source: who-gho-malaria-estimates
 - date: '2004'
   series: cases
-  value: 251183158
-  low: 232000000
-  high: 280000000
+  value: 249929889
+  low: 231000000
+  high: 276000000
   source: who-gho-malaria-estimates
 - date: '2005'
   series: cases
-  value: 250827779
-  low: 233000000
-  high: 276000000
+  value: 249602249
+  low: 232000000
+  high: 272000000
   source: who-gho-malaria-estimates
 - date: '2006'
   series: cases
-  value: 244771914
-  low: 227000000
-  high: 269000000
+  value: 243636245
+  low: 226000000
+  high: 267000000
   source: who-gho-malaria-estimates
 - date: '2007'
   series: cases
-  value: 239666413
+  value: 238888614
   low: 222000000
-  high: 262000000
+  high: 259000000
   source: who-gho-malaria-estimates
 - date: '2008'
   series: cases
-  value: 237637562
+  value: 237294337
   low: 221000000
-  high: 258000000
+  high: 256000000
   source: who-gho-malaria-estimates
 - date: '2009'
   series: cases
-  value: 242784645
-  low: 225000000
-  high: 265000000
+  value: 242440453
+  low: 226000000
+  high: 263000000
   source: who-gho-malaria-estimates
 - date: '2010'
   series: cases
-  value: 244506717
-  low: 226000000
-  high: 269000000
+  value: 244014744
+  low: 227000000
+  high: 266000000
   source: who-gho-malaria-estimates
 - date: '2011'
   series: cases
-  value: 237796199
-  low: 220000000
-  high: 259000000
+  value: 237552764
+  low: 221000000
+  high: 258000000
   source: who-gho-malaria-estimates
 - date: '2012'
   series: cases
-  value: 233131290
+  value: 232659010
   low: 217000000
-  high: 255000000
+  high: 252000000
   source: who-gho-malaria-estimates
 - date: '2013'
   series: cases
-  value: 227922326
+  value: 227732333
   low: 213000000
-  high: 247000000
+  high: 245000000
   source: who-gho-malaria-estimates
 - date: '2014'
   series: cases
-  value: 225053154
-  low: 209000000
+  value: 225870228
+  low: 210000000
   high: 243000000
   source: who-gho-malaria-estimates
 - date: '2015'
   series: cases
-  value: 229741247
-  low: 214000000
-  high: 249000000
+  value: 229521798
+  low: 213000000
+  high: 248000000
   source: who-gho-malaria-estimates
 - date: '2016'
   series: cases
-  value: 231997173
-  low: 216000000
+  value: 231451922
+  low: 215000000
   high: 251000000
   source: who-gho-malaria-estimates
 - date: '2017'
   series: cases
-  value: 239684772
-  low: 223000000
-  high: 259000000
+  value: 238465732
+  low: 222000000
+  high: 258000000
   source: who-gho-malaria-estimates
 - date: '2018'
   series: cases
-  value: 238083200
-  low: 221000000
-  high: 258000000
+  value: 236006780
+  low: 219000000
+  high: 256000000
   source: who-gho-malaria-estimates
 - date: '2019'
   series: cases
-  value: 239500520
-  low: 221000000
-  high: 261000000
+  value: 235863392
+  low: 217000000
+  high: 258000000
   source: who-gho-malaria-estimates
 - date: '2020'
   series: cases
-  value: 251140747
-  low: 229000000
-  high: 278000000
+  value: 247872033
+  low: 225000000
+  high: 274000000
   source: who-gho-malaria-estimates
 - date: '2021'
   series: cases
-  value: 254322591
-  low: 232000000
-  high: 283000000
+  value: 251428446
+  low: 229000000
+  high: 279000000
   source: who-gho-malaria-estimates
 - date: '2022'
   series: cases
-  value: 258841993
-  low: 235000000
-  high: 288000000
+  value: 255595945
+  low: 233000000
+  high: 284000000
   source: who-gho-malaria-estimates
 - date: '2023'
   series: cases
-  value: 272878620
-  low: 248000000
-  high: 304000000
+  value: 270343163
+  low: 247000000
+  high: 300000000
   source: who-gho-malaria-estimates
 - date: '2024'
   series: cases
-  value: 281741573
-  low: 256000000
-  high: 313000000
+  value: 278252783
+  low: 253000000
+  high: 309000000
+  source: who-gho-malaria-estimates
+- date: '2025'
+  series: cases
+  value: 286607028
+  low: 259000000
+  high: 318000000
   source: who-gho-malaria-estimates
 items:
 - id: mus

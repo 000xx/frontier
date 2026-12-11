@@ -10,9 +10,9 @@ WHO's modelled estimates of malaria cases and deaths worldwide, one row per year
 | Cases URL | https://ghoapi.azureedge.net/api/MALARIA_EST_CASES?$filter=SpatialDim eq 'GLOBAL' |
 | Deaths URL | https://ghoapi.azureedge.net/api/MALARIA_EST_DEATHS?$filter=SpatialDim eq 'GLOBAL' |
 | Indicator pages | https://www.who.int/data/gho/data/indicators/indicator-details/GHO/estimated-number-of-malaria-cases |
-| GHO records last updated | 2025-12-19 (the `Date` field on every record) |
-| Retrieved | 2026-11-09 |
-| estimates.csv SHA-256 | 66b8242b5284952d7440d3ca11e96a0ce741fe690cd1bb3a239ce0896339db91 |
+| GHO records last updated | 2026-12-09 to 2026-12-09 (the `Date` field on the records) |
+| Retrieved | 2026-12-11 |
+| estimates.csv SHA-256 | 2b5824a839579a1747578dacacf4d0f643afdd4c6ea5b801ddd29f97d2bff5fa |
 
 ## Why the GHO and not the report annex
 

@@ -25,7 +25,7 @@ chart:
   primary: problem-list
 update:
   cadence: weekly
-  last_checked: '2026-12-08'
+  last_checked: '2026-12-11'
   notes: Items come from scripts/import_erdos_problems.py. AI involvement comes from the AI-contributions
     wiki, which was frozen on 2026-06-30, so later AI contributions are not marked. Deliberately no solved
     count or count-over-time series, at the request implied by erdosproblems.com's 2026-10-06 change;
@@ -1689,7 +1689,7 @@ items:
   label: Problem 210
   group: geometry
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/210
   source: erdos-database
 - id: '211'
@@ -2286,7 +2286,7 @@ items:
   label: Problem 289
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/289
   source: erdos-database
 - id: '290'
@@ -4123,7 +4123,7 @@ items:
   label: Problem 524
   group: analysis
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/524
   source: erdos-database
@@ -5113,7 +5113,7 @@ items:
   label: Problem 655
   group: geometry
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/655
   source: erdos-database
   note: The database marks the statement as ambiguous.
@@ -7710,7 +7710,7 @@ items:
   label: Problem 995
   group: analysis
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/995
   source: erdos-database
