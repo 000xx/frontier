@@ -8,10 +8,10 @@ The community database of the problems on erdosproblems.com: 1221 problems, each
 | Repository | https://github.com/teorth/erdosproblems |
 | Original files | https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml and https://raw.githubusercontent.com/teorth/erdosproblems/main/data/statistics_history.csv |
 | Upstream state | `main` as of 2026-11-09; last history row is commit 026e2e5 (2026-11-09 22:07:53 UTC) |
-| Retrieved | 2026-12-08 |
-| Original problems.yaml SHA-256 | b2a378747b7cafc850b6c502406d284206700b40f617f008070c4e29769f6d44 |
-| problems.csv SHA-256 | 7e3f954c7100db5c84b0e07cd19bfde119eb3bbabe99da3430d501ac17fdacf6 |
-| statistics_history.csv SHA-256 | 6f83b3031ae52f66c99a6d16d168c1b7189fdd6884bab3f9905c491250e34a25 |
+| Retrieved | 2026-12-13 |
+| Original problems.yaml SHA-256 | 82b17d9bf49e3e2f4a70fc993b8abee2a532c3f2354d88736e96fe7bc8c5e5ad |
+| problems.csv SHA-256 | 1796f199208214305285464528e000e41619536a6b8e9fef2521c18621d44b07 |
+| statistics_history.csv SHA-256 | 6cb50412af743fd48af45cc4d4fdcef7a13e2d8552d3b8af9eb966329a43f708 |
 | Licence | Apache License 2.0 (copy in LICENSE) |
 
 The database is crowdsourced and unofficial. Its maintainers say erdosproblems.com is the more reliable source when the two differ.
