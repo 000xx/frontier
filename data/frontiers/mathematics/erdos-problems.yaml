@@ -25,7 +25,7 @@ chart:
   primary: problem-list
 update:
   cadence: weekly
-  last_checked: '2026-12-08'
+  last_checked: '2026-12-15'
   notes: Items come from scripts/import_erdos_problems.py. AI involvement comes from the AI-contributions
     wiki, which was frozen on 2026-06-30, so later AI contributions are not marked. Deliberately no solved
     count or count-over-time series, at the request implied by erdosproblems.com's 2026-10-06 change;
@@ -1279,7 +1279,7 @@ items:
   label: Problem 156
   group: sidon sets
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/156
   source: erdos-database
 - id: '157'
@@ -1689,7 +1689,7 @@ items:
   label: Problem 210
   group: geometry
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/210
   source: erdos-database
 - id: '211'
@@ -2286,7 +2286,7 @@ items:
   label: Problem 289
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/289
   source: erdos-database
 - id: '290'
@@ -4123,7 +4123,7 @@ items:
   label: Problem 524
   group: analysis
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/524
   source: erdos-database
@@ -4439,7 +4439,7 @@ items:
   label: Problem 566
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/566
   source: erdos-database
 - id: '567'
@@ -4460,7 +4460,7 @@ items:
   label: Problem 569
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/569
   source: erdos-database
 - id: '570'
@@ -4488,7 +4488,7 @@ items:
   label: Problem 573
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/573
   source: erdos-database
 - id: '574'
@@ -4841,7 +4841,7 @@ items:
   label: Problem 620 (Erdős-Rogers problem)
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/620
   source: erdos-database
 - id: '621'
@@ -4873,7 +4873,7 @@ items:
   label: Problem 624
   group: combinatorics
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/624
   source: erdos-database
 - id: '625'
@@ -5113,7 +5113,7 @@ items:
   label: Problem 655
   group: geometry
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/655
   source: erdos-database
   note: The database marks the statement as ambiguous.
@@ -5645,7 +5645,7 @@ items:
   label: Problem 725
   group: combinatorics
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/725
   source: erdos-database
 - id: '726'
@@ -5758,7 +5758,7 @@ items:
   label: Problem 740
   group: graph theory
   status: open
-  status_detail: not provable
+  status_detail: not provable (Lean)
   url: https://www.erdosproblems.com/740
   source: erdos-database
 - id: '741'
@@ -7710,7 +7710,7 @@ items:
   label: Problem 995
   group: analysis
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/995
   source: erdos-database
@@ -8517,7 +8517,7 @@ items:
   label: Problem 1097
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/1097
   source: erdos-database
@@ -8676,7 +8676,7 @@ items:
   label: Problem 1118
   group: analysis
   status: done
-  status_detail: solved
+  status_detail: solved (Lean)
   url: https://www.erdosproblems.com/1118
   source: erdos-database
 - id: '1119'
@@ -8789,7 +8789,7 @@ items:
   label: Problem 1132
   group: analysis
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/1132
   source: erdos-database
