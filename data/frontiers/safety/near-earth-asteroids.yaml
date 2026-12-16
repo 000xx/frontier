@@ -29,13 +29,16 @@ series:
   label: Larger than 1 km
 update:
   cadence: monthly
-  last_checked: '2026-11-09'
+  last_checked: '2026-12-16'
   notes: 'Only one dated snapshot was read, from the NASA page of 15 April 2026 whose infographic reflects data as of
     3 December 2025. The page gives remaining-to-find estimates of about 50 asteroids larger than 1 km and about
     14,000 larger than 140 m; these are not stored because they are estimates. The NASA CNEOS discovery statistics
     page (https://cneos.jpl.nasa.gov/stats/totals.html) is the preferred primary source, but it could not be opened in
     this run, so its figures are not verified against this page. Add time series from it, or from the monthly updates,
-    before the status is set to live.'
+    before the status is set to live. Checked on 2026-12-16: the CNEOS totals page opened but its
+    table rows did not load, so no newer figures were added. ESA''s article of 20 November 2025 says the count of
+    identified near-Earth asteroids passed 40,000 in November 2025, while NASA''s page gives 39,123 as of 3 December
+    2025; the two agencies'' counts differ and the reason is not stated in either source.'
 sources:
 - id: nasa-near-earth-asteroids
   name: NASA Science, "Near-Earth Asteroids" (planetary defense page with monthly infographic)
@@ -64,6 +67,12 @@ observations:
   source: nasa-near-earth-asteroids
   note: NASA page infographic, "Discovered asteroids larger than 1 kilometer", data as of December 2025.
 events:
+- date: '2025-11-20'
+  kind: milestone
+  title: ESA reports that known near-Earth asteroids have passed 40,000
+  why_it_matters: About a quarter of them were found in the three years before, per ESA, which shows how fast surveys are
+    filling in the catalogue. NASA's own count for the same weeks was lower (see notes).
+  url: https://www.esa.int/articles/40-000-near-earth-asteroids-discovered
 - date: '2022-02-17'
   kind: milestone
   title: The count of medium-sized near-Earth asteroids passes 10,000, at 10,004 by 6 February
