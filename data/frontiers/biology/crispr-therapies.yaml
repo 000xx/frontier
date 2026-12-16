@@ -37,12 +37,12 @@ series:
   label: CRISPR-based therapies
 update:
   cadence: monthly
-  last_checked: '2026-11-09'
+  last_checked: '2026-12-16'
   notes: 'Four candidates are added. Casgevy is the only approved one here, from the FDA announcement of 8 December
     2023. The lonvo-z filing and the nex-z and risto-cel trial statuses come from company releases, so they are
-    claimed, not confirmed by a regulator. Next checks: the FDA decision on lonvo-z (PDUFA target 10 March 2027); the
-    MAGNITUDE (ATTR-CM) clinical hold, which was still under FDA discussion in January 2026; the risto-cel BLA, which
-    the company expects as early as year-end 2026. Not yet covered: other CRISPR programmes, including Verve and
+    claimed, not confirmed by a regulator. Next checks: the FDA decision on lonvo-z (PDUFA target 10 March 2027); the risto-cel BLA, which the company
+    expects as early as year-end 2026 (Beam''s release of 4 November 2026 still says so; no filing was found on
+    2026-12-16). The MAGNITUDE (ATTR-CM) hold was lifted on 2 March 2026 (Intellia release, read in a FinViz copy). Not yet covered: other CRISPR programmes, including Verve and
     others. Owner: base editors such as risto-cel use a CRISPR guide but change single DNA letters rather than
     cutting; please decide whether they belong in this frontier. The Casgevy developer is not named in the FDA
     announcement, so the developer field is left out.'
@@ -72,6 +72,12 @@ sources:
   kind: press
   notes: 'Dated 27 January 2026 (BioSpace publication 28 January 2026). The hold was imposed on 29 October 2025 after a
     Grade 4 liver transaminase case. Company statement; the MAGNITUDE (ATTR-CM) hold was still under FDA discussion.'
+- id: intellia-magnitude-hold-lift-2026
+  name: Intellia Therapeutics, FDA lift of clinical hold on MAGNITUDE phase 3 trial in ATTR-CM
+  url: https://finviz.com/news/326694/intellia-therapeutics-announces-fda-lift-of-clinical-hold-on-magnitude-phase-3-clinical-trial-in-attr-cm
+  kind: press
+  notes: 'Company release dated 2 March 2026 (GlobeNewswire), read as reproduced on FinViz. Lists the added safety
+    measures: closer liver monitoring, steroid guidance, and exclusion of some liver and cardiac patients. Company claim.'
 - id: beam-q1-2026
   name: Beam Therapeutics, first quarter 2026 financial results and business updates
   url: https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-first-quarter-2026-financial-results/
@@ -107,7 +113,7 @@ candidates:
   name: Nexiguran ziclumeran (nex-z)
   developer: Intellia Therapeutics
   stage: Phase 3
-  key_result: 'MAGNITUDE-2 phase 3 trial in ATTRv-PN: clinical hold lifted by FDA on 27 January 2026. The MAGNITUDE (ATTR-CM) hold was still under FDA discussion at that date.'
+  key_result: 'MAGNITUDE-2 phase 3 trial in ATTRv-PN: clinical hold lifted by FDA on 27 January 2026. MAGNITUDE phase 3 trial in ATTR-CM: hold lifted on 2 March 2026 (company statement).'
   source: intellia-hold-lift-2026
   url: https://www.biospace.com/press-releases/intellia-therapeutics-announces-fda-lift-of-clinical-hold-on-magnitude-2-phase-3-clinical-trial-in-attrv-pn
   note: Hold imposed 29 October 2025 after a Grade 4 liver transaminase case in the MAGNITUDE trial. Company statement.
@@ -130,6 +136,11 @@ events:
   title: FDA lifts the clinical hold on the MAGNITUDE-2 trial of nex-z
   why_it_matters: The hold came after a serious liver reaction; lifting it lets enrolment resume with extra liver monitoring.
   url: https://www.biospace.com/press-releases/intellia-therapeutics-announces-fda-lift-of-clinical-hold-on-magnitude-2-phase-3-clinical-trial-in-attrv-pn
+- date: '2026-03-02'
+  kind: milestone
+  title: FDA lifts the clinical hold on the MAGNITUDE trial of nex-z in ATTR-CM
+  why_it_matters: Both nex-z phase 3 trials can enrol again, with tighter liver checks and fewer eligible heart patients, per the company.
+  url: https://finviz.com/news/326694/intellia-therapeutics-announces-fda-lift-of-clinical-hold-on-magnitude-phase-3-clinical-trial-in-attr-cm
 - date: '2026-05-07'
   kind: news
   title: Beam expects to file a BLA for risto-cel as early as year-end 2026
