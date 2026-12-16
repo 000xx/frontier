@@ -23,13 +23,14 @@ chart:
   primary: record-chart
 update:
   cadence: monthly
-  last_checked: '2026-11-09'
+  last_checked: '2026-12-16'
   notes: 'Records were taken from news articles, all of them about Falcon 9 booster B1067 except the first, which
     is B1062. Only the record-setting flights listed here were opened. Flights 21 to 24, 26 and 28 to 32 are not yet
     recorded, so the history is incomplete; the current record (37, 2026-08-25) was checked against two articles.
     The dates for the 20th, 25th, 27th, 35th flights are those in the preview articles, not confirmed by a
-    post-launch article. Check SpaceX and launch logs for flights after August 2026. No 38th flight was found in
-    search on 2026-11-09.'
+    post-launch article. Check SpaceX and launch logs for flights after August 2026. No 38th flight was found in search on 2026-11-09. Checked again on 2026-12-16:
+    search found no 38th flight, and the booster tracker at https://spaceodysseyhub.com/launches/boosters still gives
+    37 (B1067) as the highest flight count.'
 sources:
 - id: spaceflightnow
   name: Spaceflight Now launch coverage
