@@ -29,7 +29,7 @@ chart:
   - reign-timeline
 update:
   cadence: monthly
-  last_checked: '2026-11-09'
+  last_checked: '2026-12-16'
   notes: 'Every record was read from the paper abstract (arXiv) or, for JADES-GS-z13-0, from the paper
     text and Table 1. Dates are the first arXiv submission dates. A record is a galaxy whose spectroscopic
     redshift beats every earlier spectroscopic galaxy redshift; quasars and gamma-ray bursts are not
@@ -43,7 +43,8 @@ update:
     (4) The journal for Curtis-Lake et al. was not confirmed from the publisher in this run; Wikipedia
     cites it as published in a Nature journal. (5) The Open Journal of Astrophysics page for MoM-z14 could
     not be opened (blocked fetch); the journal, volume and DOI come from the ISTA repository record.
-    Check arXiv astro-ph.GA and JWST programme news for new z_spec claims; ignore photometric candidates.'
+    Check arXiv astro-ph.GA and JWST programme news for new z_spec claims; ignore photometric candidates. Checked on 2026-12-16: search found no
+    spectroscopic redshift above MoM-z14 (14.44).'
 sources:
 - id: naidu-2025
   name: 'R. P. Naidu et al., "A Cosmic Miracle: A Remarkably Luminous Galaxy at z_spec = 14.44 Confirmed
