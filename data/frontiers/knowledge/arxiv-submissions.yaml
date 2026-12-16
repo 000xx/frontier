@@ -97,4 +97,4 @@ observations:
 - {date: '2023', series: all, value: 208493, source: arxiv-monthly-csv}
 - {date: '2024', series: all, value: 244031, source: arxiv-monthly-csv}
 - {date: '2025', series: all, value: 284486, source: arxiv-monthly-csv}
-- {date: '2026', series: all, value: 377677, source: arxiv-monthly-csv}
+- {date: '2026', series: all, value: 379864, source: arxiv-monthly-csv}
