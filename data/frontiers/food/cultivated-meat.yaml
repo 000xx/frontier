@@ -52,15 +52,17 @@ items:
   note: Date is the gazettal date on FSANZ's application page. The board approval date is not stated there.
 update:
   cadence: monthly
-  last_checked: '2026-11-09'
+  last_checked: '2026-12-16'
   notes: 'Three approvals are listed, all from records opened on 2026-11-09. Not yet listed, because the primary record
     was not opened: the FDA consultation for UPSIDE Foods chicken (FDA page blocked; a secondary source says it came
     four months before GOOD Meat''s, which would put it in late 2022, but that is not a date read from a source); the
     other Singapore products (Vow quail and Parima chicken, reported in a FoodNavigator article of 18 February 2026
     without dates); the UK pet food approval for Meatly; and any approval in Israel, Hong Kong, the EU (reported as not
     yet granted) or elsewhere. Sources disagree on the US count (a 2026 FoodNavigator article gives five products but
-    says three were approved in 2025). Resolve against FDA and USDA records before marking live. No fetcher: no
-    machine-readable registry with approval dates was found.'
+    says three were approved in 2025). Resolve against FDA and USDA records before marking live. No fetcher: no machine-readable registry with approval dates was found. Checked on 2026-12-16: vegconomist''s
+    approvals page reports a UK approval on 4 November 2026 (Defra and APHA) for Ivy Farm''s cultivated Wagyu beef as a
+    pet food ingredient, and no human-food approvals in November or December 2026. The Defra or APHA record was not
+    opened, and pet food sits outside the current items, like Meatly, so it is not listed.'
 sources:
 - id: fsanz-a1269
   name: FSANZ, application A1269, Cultured Quail as a Novel Food (Vow Group Pty Ltd)
