@@ -1,6 +1,6 @@
 # Notice for this dataset
 
-`estimates.csv` holds WHO's global estimates of malaria cases and deaths, 2000 to 2024, as published in the WHO Global Health Observatory and in the World malaria report 2025. Copyright in the data stays with the World Health Organization.
+`estimates.csv` holds WHO's global estimates of malaria cases and deaths, 2000 to 2025, as published in the WHO Global Health Observatory and in the World malaria report 2026. Copyright in the data stays with the World Health Organization.
 
 ## Which terms apply
 
@@ -27,6 +27,6 @@ Two sets of WHO terms are relevant. Both were read on 2026-11-09.
 
 The data terms ask for WHO, the dataset title, the year, the date of access, and acknowledgement of the countries that supplied the underlying data. Charts drawn from this file should carry:
 
-> Source: WHO, Global Health Observatory: Estimated number of malaria cases and Estimated number of malaria deaths (World malaria report 2025), 2025, accessed 9 November 2026. Estimates are based on data reported by national malaria programmes of malaria-endemic countries. WHO does not endorse this site.
+> Source: WHO, Global Health Observatory: Estimated number of malaria cases and Estimated number of malaria deaths (World malaria report 2026), 2026, accessed 16 December 2026. Estimates are based on data reported by national malaria programmes of malaria-endemic countries. WHO does not endorse this site.
 
 Where report content is quoted or summarised, cite: World Health Organization. World malaria report 2025. Geneva: WHO; 2025. Licence: CC BY-NC-SA 3.0 IGO.
