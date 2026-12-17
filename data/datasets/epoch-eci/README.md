@@ -8,8 +8,8 @@ Epoch AI's Epoch Capabilities Index (ECI) for 255 language models, one row per m
 | Source page | https://epoch.ai/eci |
 | Original file | https://epoch.ai/data/eci_scores.csv |
 | Method | https://epoch.ai/data/eci-documentation and https://github.com/epoch-research/eci-public |
-| Retrieved | 2026-12-16 |
-| eci_scores.csv SHA-256 | 55d578d662d7dc321bca9573ea6ae184221cb23920cc4f0b6dc1c7705cc557e6 |
+| Retrieved | 2026-12-17 |
+| eci_scores.csv SHA-256 | 7970157540d322c6443ec6b5ddff5d6a7ebd1027df43b19de194bc0f112dce97 |
 
 ## How eci_scores.csv was made
 
