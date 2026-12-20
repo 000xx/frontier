@@ -31,7 +31,7 @@ series:
   label: Sequence records
 update:
   cadence: monthly
-  last_checked: '2026-12-16'
+  last_checked: '2026-12-20'
   notes: 'Observations come from the release table on the GenBank statistics page. The fetcher adds new releases and
     updates the last three when their figures change; older releases are kept, and changes to them are printed in the run
     log only. Still to add: a reading list.
@@ -564,3 +564,5 @@ observations:
 - {date: '2026-08', series: sequences, value: 267383895, source: ncbi-genbank-statistics}
 - {date: '2026-10', series: bases, value: 9384961284424, source: ncbi-genbank-statistics}
 - {date: '2026-10', series: sequences, value: 269895537, source: ncbi-genbank-statistics}
+- {date: '2026-12', series: bases, value: 9988035330566, source: ncbi-genbank-statistics}
+- {date: '2026-12', series: sequences, value: 270832765, source: ncbi-genbank-statistics}
