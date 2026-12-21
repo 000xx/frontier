@@ -34,7 +34,7 @@ series:
   label: Best model, Epoch AI runs
 update:
   cadence: quarterly
-  last_checked: '2026-12-16'
+  last_checked: '2026-12-21'
   notes: 'Records are rebuilt from Epoch''s benchmark_data.zip (member chess_puzzles.csv) by
     scripts/fetchers/chess_puzzles.py; do not edit them by hand. Values are Epoch''s mean_score times 100,
     rounded to two decimals. A model is a record when its score beats every model with an earlier release
@@ -74,3 +74,4 @@ records:
 - {date: '2026-11-09', value: 79.0, series: epoch-runs, holder: claude-fable-5-2_max, conditions: developer Anthropic; standard error 4.09 points; Epoch AI evaluation; date is the model's release date, status: confirmed, source: epoch-benchmarks}
 - {date: '2026-11-18', value: 83.0, series: epoch-runs, holder: gemini-4-neon_xhigh, conditions: developer Google DeepMind; standard error 3.78 points; Epoch AI evaluation; date is the model's release date, status: confirmed, source: epoch-benchmarks}
 - {date: '2026-12-11', value: 85.0, series: epoch-runs, holder: gpt-6.3-astra_max, conditions: developer OpenAI; standard error 3.59 points; Epoch AI evaluation; date is the model's release date, status: confirmed, source: epoch-benchmarks}
+- {date: '2026-12-21', value: 92.0, series: epoch-runs, holder: gpt-ada_max, conditions: developer OpenAI; standard error 2.73 points; Epoch AI evaluation; date is the model's release date, status: confirmed, source: epoch-benchmarks}
