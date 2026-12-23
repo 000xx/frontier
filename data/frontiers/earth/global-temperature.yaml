@@ -66,6 +66,13 @@ events:
   title: Copernicus says 2024 was the first calendar year to pass a milestone set by world leaders
   why_it_matters: A separate European analysis reached the same record year and tied it to the long-term warming goals.
   url: https://www.thestar.com.my/news/world/2025/01/11/earth-passes-critical-climate-change-threshold-in-2024-scientists
+- date: '2026-12-09'
+  kind: milestone
+  title: Copernicus finds November 2026 was the first month on record more than 2 degrees above pre-industrial
+  why_it_matters: With a strong El Niño building, the monthly global average crossed 2.05 degrees over the 1850 to 1900
+    level in ERA5. A single month is not the long-term warming the Paris goals refer to, but it shows how close annual
+    values are getting to that line.
+  url: https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels
 observations:
 - {date: '1880', series: gistemp-land-ocean, value: -0.17, source: nasa-gistemp-annual}
 - {date: '1881', series: gistemp-land-ocean, value: -0.09, source: nasa-gistemp-annual}
