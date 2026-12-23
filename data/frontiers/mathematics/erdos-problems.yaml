@@ -25,7 +25,7 @@ chart:
   primary: problem-list
 update:
   cadence: weekly
-  last_checked: '2026-12-16'
+  last_checked: '2026-12-23'
   notes: Items come from scripts/import_erdos_problems.py. AI involvement comes from the AI-contributions
     wiki, which was frozen on 2026-06-30, so later AI contributions are not marked. Deliberately no solved
     count or count-over-time series, at the request implied by erdosproblems.com's 2026-10-06 change;
@@ -565,7 +565,7 @@ items:
   label: Problem 60
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/60
   source: erdos-database
 - id: '61'
@@ -684,7 +684,7 @@ items:
   label: Problem 76
   group: graph theory
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/76
   source: erdos-database
 - id: '77'
@@ -1100,7 +1100,7 @@ items:
   label: Problem 132
   group: distances
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/132
   source: erdos-database
 - id: '133'
@@ -1702,8 +1702,8 @@ items:
 - id: '212'
   label: Problem 212
   group: geometry
-  status: open
-  status_detail: open
+  status: done
+  status_detail: disproved
   url: https://www.erdosproblems.com/212
   source: erdos-database
 - id: '213'
@@ -2516,7 +2516,7 @@ items:
   label: Problem 320
   group: number theory
   status: done
-  status_detail: solved
+  status_detail: solved (Lean)
   url: https://www.erdosproblems.com/320
   source: erdos-database
 - id: '321'
@@ -2935,7 +2935,7 @@ items:
   label: Problem 372
   group: number theory
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/372
   source: erdos-database
 - id: '373'
@@ -3004,7 +3004,7 @@ items:
   label: Problem 381
   group: number theory
   status: done
-  status_detail: disproved
+  status_detail: disproved (Lean)
   url: https://www.erdosproblems.com/381
   source: erdos-database
 - id: '382'
@@ -3137,7 +3137,7 @@ items:
   label: Problem 398 (Brocard-Ramanujan conjecture)
   group: number theory
   status: open
-  status_detail: falsifiable
+  status_detail: falsifiable (Lean)
   url: https://www.erdosproblems.com/398
   source: erdos-database
 - id: '399'
@@ -4003,14 +4003,14 @@ items:
   label: Problem 509
   group: analysis
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/509
   source: erdos-database
 - id: '510'
   label: Problem 510 (Chowla's cosine problem)
   group: analysis
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/510
   source: erdos-database
 - id: '511'
@@ -4317,7 +4317,7 @@ items:
   label: Problem 549
   group: graph theory
   status: done
-  status_detail: disproved
+  status_detail: disproved (Lean)
   url: https://www.erdosproblems.com/549
   source: erdos-database
 - id: '550'
@@ -4504,7 +4504,7 @@ items:
   label: Problem 575
   group: graph theory
   status: done
-  status_detail: disproved
+  status_detail: disproved (Lean)
   ai_involvement: assisted
   url: https://www.erdosproblems.com/575
   source: erdos-database
@@ -4599,7 +4599,7 @@ items:
   label: Problem 588
   group: geometry
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/588
   source: erdos-database
 - id: '589'
@@ -4637,7 +4637,7 @@ items:
   label: Problem 593
   group: set theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/593
   source: erdos-database
   note: AI wiki lists only AI attempts rated incorrect or unverified.
@@ -5087,7 +5087,7 @@ items:
   label: Problem 652
   group: geometry
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   ai_involvement: assisted
   url: https://www.erdosproblems.com/652
   source: erdos-database
@@ -5121,7 +5121,7 @@ items:
   label: Problem 656
   group: number theory
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/656
   source: erdos-database
 - id: '657'
@@ -6214,7 +6214,7 @@ items:
   label: Problem 800
   group: graph theory
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/800
   source: erdos-database
 - id: '801'
@@ -6277,7 +6277,7 @@ items:
   label: Problem 809
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/809
   source: erdos-database
 - id: '810'
@@ -6456,7 +6456,7 @@ items:
   label: Problem 833
   group: graph theory
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/833
   source: erdos-database
 - id: '834'
@@ -6766,7 +6766,7 @@ items:
   label: Problem 872 (primitive saturation game)
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/872
   source: erdos-database
@@ -6842,7 +6842,7 @@ items:
   label: Problem 882
   group: number theory
   status: done
-  status_detail: solved
+  status_detail: solved (Lean)
   url: https://www.erdosproblems.com/882
   source: erdos-database
 - id: '883'
@@ -7062,7 +7062,7 @@ items:
   label: Problem 911
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/911
   source: erdos-database
 - id: '912'
@@ -7101,7 +7101,7 @@ items:
   label: Problem 916
   group: graph theory
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/916
   source: erdos-database
 - id: '917'
@@ -7240,7 +7240,7 @@ items:
   label: Problem 935
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/935
   source: erdos-database
@@ -7301,7 +7301,7 @@ items:
   label: Problem 943
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/943
   source: erdos-database
@@ -7310,7 +7310,7 @@ items:
   label: Problem 944
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/944
   source: erdos-database
 - id: '945'
@@ -7629,8 +7629,8 @@ items:
 - id: '985'
   label: Problem 985
   group: number theory
-  status: open
-  status_detail: open
+  status: done
+  status_detail: proved
   ai_involvement: assisted
   url: https://www.erdosproblems.com/985
   source: erdos-database
@@ -7664,7 +7664,7 @@ items:
   label: Problem 989
   group: discrepancy
   status: done
-  status_detail: solved
+  status_detail: solved (Lean)
   url: https://www.erdosproblems.com/989
   source: erdos-database
 - id: '990'
@@ -7846,7 +7846,7 @@ items:
   label: Problem 1012
   group: graph theory
   status: done
-  status_detail: solved
+  status_detail: solved (Lean)
   url: https://www.erdosproblems.com/1012
   source: erdos-database
 - id: '1013'
@@ -7885,7 +7885,7 @@ items:
   label: Problem 1017
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/1017
   source: erdos-database
 - id: '1018'
@@ -8244,7 +8244,7 @@ items:
   label: Problem 1062
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/1062
   source: erdos-database
@@ -8260,7 +8260,7 @@ items:
   label: Problem 1064
   group: number theory
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/1064
   source: erdos-database
 - id: '1065'
@@ -8297,7 +8297,7 @@ items:
   label: Problem 1069
   group: geometry
   status: done
-  status_detail: solved
+  status_detail: solved (Lean)
   url: https://www.erdosproblems.com/1069
   source: erdos-database
 - id: '1070'
@@ -8372,7 +8372,7 @@ items:
   label: Problem 1079
   group: graph theory
   status: done
-  status_detail: solved
+  status_detail: solved (Lean)
   ai_involvement: assisted
   url: https://www.erdosproblems.com/1079
   source: erdos-database
@@ -8627,7 +8627,7 @@ items:
   label: Problem 1111
   group: graph theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/1111
   source: erdos-database
 - id: '1112'
@@ -8798,7 +8798,7 @@ items:
   label: Problem 1133
   group: analysis
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/1133
   source: erdos-database
   note: AI wiki lists only AI attempts rated incorrect or unverified.
@@ -8888,7 +8888,7 @@ items:
   label: Problem 1144
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/1144
   source: erdos-database
 - id: '1145'
@@ -9107,7 +9107,7 @@ items:
   label: Problem 1173
   group: set theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/1173
   source: erdos-database
 - id: '1174'
@@ -9301,7 +9301,7 @@ items:
   label: Problem 1198
   group: additive combinatorics
   status: done
-  status_detail: disproved
+  status_detail: disproved (Lean)
   ai_involvement: assisted
   url: https://www.erdosproblems.com/1198
   source: erdos-database
@@ -9324,7 +9324,7 @@ items:
   label: Problem 1201
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/1201
   source: erdos-database
   note: AI wiki lists only AI attempts rated incorrect or unverified.
