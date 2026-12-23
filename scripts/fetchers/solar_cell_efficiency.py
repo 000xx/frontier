@@ -42,6 +42,8 @@ HEADERS = {
 EFFICIENCY = [("Combined efficiency (%)", "exact"), ("Revised/New", "prefix"), ("Efficiency", "prefix")]
 NUMERIC = ["uncertainty_pct", "area_cm2", "suns"]
 EXCEL_EPOCH = dt.date(1899, 12, 30)
+# Sheets besides the record table that the workbook may carry (normalised names).
+KNOWN_EXTRA_SHEETS = {"disclaimer"}
 
 
 def _norm(text):
@@ -140,13 +142,23 @@ def build_csv(raw):
         wb = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True)
     except Exception as exc:  # noqa: BLE001
         raise common.SourceError(f"could not open the workbook: {exc}") from exc
-    if len(wb.worksheets) != 1:
-        raise common.SourceError(f"expected one sheet, found {wb.sheetnames}")
-    rows = list(wb.worksheets[0].iter_rows(values_only=True))
-    header_at = next((i for i, r in enumerate(rows[:20])
-                      if any(_norm(c) == "record identifier" for c in r)), None)
-    if header_at is None:
-        raise common.SourceError("no 'Record Identifier' header row in the first 20 rows")
+    # Since December 2026 the workbook also carries a "Disclaimer" sheet. Read the one sheet that
+    # has the record table; refuse any other unexpected sheet rather than guess.
+    data_sheets = []
+    for ws in wb.worksheets:
+        ws_rows = list(ws.iter_rows(values_only=True))
+        at = next((i for i, r in enumerate(ws_rows[:20])
+                   if any(_norm(c) == "record identifier" for c in r)), None)
+        if at is not None:
+            data_sheets.append((ws.title, ws_rows, at))
+    if len(data_sheets) != 1:
+        raise common.SourceError(f"expected one sheet with a 'Record Identifier' header row in the first "
+                                 f"20 rows, found {len(data_sheets)}; sheets: {wb.sheetnames}")
+    data_title, rows, header_at = data_sheets[0]
+    extra = [name for name in wb.sheetnames if name != data_title]
+    unknown = [name for name in extra if _norm(name) not in KNOWN_EXTRA_SHEETS]
+    if unknown:
+        raise common.SourceError(f"unexpected sheet(s) {unknown} besides the record table '{data_title}'")
     headers = [_norm(c) for c in rows[header_at]]
     cols = {key: _find(headers, name, how) for key, (name, how) in HEADERS.items()}
     eff_cols = [_find(headers, name, how) for name, how in EFFICIENCY]

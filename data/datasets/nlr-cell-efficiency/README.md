@@ -14,7 +14,7 @@ The record table behind NLR's Best Research-Cell Efficiency Chart: 562 certified
 
 ## How records.csv was made
 
-From the single sheet of the original workbook, one row per record, keeping these columns:
+From the record-table sheet of the original workbook (the one with the "Record Identifier" header; since December 2026 the workbook also has a "Disclaimer" sheet, which is not copied), one row per record, keeping these columns:
 
 | Column here | Original column |
 | --- | --- |
