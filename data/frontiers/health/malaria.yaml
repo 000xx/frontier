@@ -43,7 +43,7 @@ stages:
 - Rollout
 update:
   cadence: monthly
-  last_checked: '2026-12-16'
+  last_checked: '2026-12-23'
   notes: 'Observations are from the World malaria report 2026 (published 9 December 2026, estimates to 2025),
     read from the WHO Global Health Observatory on 2026-12-16 (see data/datasets/who-malaria-estimates). WHO revised
     every earlier year with this report, so the whole series was replaced. The 2025 central values match the WHO
