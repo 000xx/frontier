@@ -28,11 +28,17 @@ series:
   label: Third observing run, first half (O3a) catalogs
 update:
   cadence: quarterly
-  last_checked: '2026-11-09'
+  last_checked: '2026-12-23'
   notes: 'Check the LIGO, Virgo and KAGRA catalog pages first, then GWOSC, for any release after GWTC-4.0.
     GWTC-5.0 is a draft on arXiv dated 24 June 2026 and is not yet counted here: its headline total of
-    390 does not reconcile with the 218 in GWTC-4.0 and needs checking against the final release. No reading
-    list yet: none of the links were opened for this purpose.'
+    390 does not reconcile with the 218 in GWTC-4.0 and needs checking against the final release. GWTC-5.0''s
+    LIGO document page (LIGO-P2600152-v6, opened 2026-12-23) explains 390 as 229 candidates from the first part of
+    O4 plus 161 new from O4b, so the O4a count appears to have been restated from GWTC-4.0. GWTC-6.0 (arXiv
+    2612.23563, 15 December 2026, submitted to ApJL, read through the papers.cool listing and the University
+    of Glasgow release of 16 December 2026) adds 100 candidates from O4c (28 January to 18 November 2025) for a
+    stated cumulative 490 with p_astro of at least 0.5. Neither 390 nor 490 is counted yet: add them once the
+    restated O4a figure is confirmed in a published catalog or on GWOSC. No reading list yet: none of the links
+    were opened for this purpose.'
 sources:
 - id: ligo-gwtc-4-0
   name: LIGO, GWTC-4.0 catalog summary (O4a)
@@ -106,6 +112,12 @@ events:
   why_it_matters: A draft would add the second half of the fourth observing run, but its headline total still
     has to be reconciled with the earlier release before the count moves.
   url: https://arxiv.org/pdf/2605.27225
+- date: '2026-12-15'
+  kind: paper
+  title: GWTC-6.0 closes out the fourth observing run with 100 more candidates
+  why_it_matters: The last part of the fourth run, ending in November 2025, brings the collaboration's stated total to
+    490 signals, more than double the count at the end of 2024, though the papers are still under review.
+  url: https://www.gla.ac.uk/news/headline_1310846_en.html
 observations:
 - date: '2017-08-25'
   value: 11
