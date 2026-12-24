@@ -25,7 +25,7 @@ number,prize,status,status_last_update,informal_status,informal_last_update,form
 24,no,proved (Lean),2026-04-23,proved,2026-04-23,Lean,2026-04-23,yes,graph theory,
 25,no,open,2025-08-31,open,2025-08-31,unformalized,,yes,number theory,
 26,no,disproved (Lean),2025-12-28,disproved,2025-12-28,Lean,2025-12-28,yes,number theory;divisors,
-27,$100,disproved,2025-08-31,disproved,2025-08-31,unformalized,,no,number theory;covering systems,
+27,$100,disproved,2025-08-31,disproved,2025-08-31,unformalized,,yes,number theory;covering systems,
 28,$500,open,2025-08-31,open,2025-08-31,unformalized,,yes,number theory;additive basis,
 29,$100,proved (Lean),2026-08-24,proved,2025-08-31,Lean,2026-08-24,yes,number theory;additive basis,
 30,$1000,open,2025-08-31,open,2025-08-31,unformalized,,yes,number theory;sidon sets;additive combinatorics,
@@ -50,7 +50,7 @@ number,prize,status,status_last_update,informal_status,informal_last_update,form
 49,no,proved (Lean),2026-08-24,proved,2025-08-31,Lean,2026-08-24,yes,number theory;primes,
 50,$250,open,2025-08-31,open,2025-08-31,unformalized,,yes,number theory,
 51,no,open,2025-08-31,open,2025-08-31,unformalized,,yes,number theory,
-52,$250,open,2026-05-28,open,2026-05-28,unformalized,,yes,number theory;additive combinatorics,sum-product problem
+52,$250,open (Lean),2026-12-23,open,2026-05-28,Lean,2026-12-23,yes,number theory;additive combinatorics,sum-product problem
 53,no,proved (Lean),2026-08-24,proved,2025-08-31,Lean,2026-08-24,yes,number theory;additive combinatorics,
 54,$100,solved,2025-08-31,solved,2025-08-31,unformalized,,no,number theory;ramsey theory,
 55,$250,solved,2025-08-31,solved,2025-08-31,unformalized,,no,number theory;ramsey theory,
