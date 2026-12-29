@@ -36,7 +36,7 @@ series:
   label: Largest notable model
 update:
   cadence: monthly
-  last_checked: '2026-12-23'
+  last_checked: '2026-12-29'
   notes: 'Records are rebuilt from Epoch''s notable models file by scripts/fetchers/training_compute.py;
     do not edit them by hand. A model is a record when its estimated training compute beats every notable
     model with an earlier publication date. Status follows Epoch''s confidence rating for each estimate:
@@ -117,7 +117,7 @@ records:
 - {date: '2022-06-29', value: 2.7415e+24, series: notable-models, holder: Minerva (540B), conditions: 'developer Google; Epoch confidence in the estimate: Confident', status: confirmed, source: epoch-notable-models}
 - {date: '2023-03-15', value: 2.1e+25, series: notable-models, holder: GPT-4 (Mar 2023), conditions: 'developer OpenAI; Epoch confidence in the estimate: Likely', status: claimed, source: epoch-notable-models}
 - {date: '2023-12-06', value: 5.0000000001e+25, series: notable-models, holder: Gemini 1.0 Ultra, conditions: 'developer Google DeepMind; Epoch confidence in the estimate: Speculative', status: claimed, source: epoch-notable-models}
-- {date: '2025-02-17', value: 3.5e+26, series: notable-models, holder: Grok 3, conditions: 'developer xAI; Epoch confidence in the estimate: Likely', status: claimed, source: epoch-notable-models}
-- {date: '2025-02-27', value: 3.8e+26, series: notable-models, holder: GPT-4.5, conditions: 'developer OpenAI; Epoch confidence in the estimate: Likely', status: claimed, source: epoch-notable-models}
-- {date: '2025-07-09', value: 5.0000000000001e+26, series: notable-models, holder: Grok 4, conditions: 'developer xAI; Epoch confidence in the estimate: Speculative', status: claimed, source: epoch-notable-models}
+- {date: '2025-02-17', value: 2.3e+26, series: notable-models, holder: Grok 3, conditions: 'developer xAI; Epoch confidence in the estimate: Likely', status: claimed, source: epoch-notable-models}
+- {date: '2025-02-27', value: 2.5e+26, series: notable-models, holder: GPT-4.5, conditions: 'developer OpenAI; Epoch confidence in the estimate: Likely', status: claimed, source: epoch-notable-models}
+- {date: '2025-07-09', value: 3.00001e+26, series: notable-models, holder: Grok 4, conditions: 'developer xAI; Epoch confidence in the estimate: Speculative', status: claimed, source: epoch-notable-models}
 - {date: '2026-09-03', value: 9.4e+26, series: notable-models, holder: GPT-6 Astra, conditions: 'developer OpenAI; Epoch confidence in the estimate: Likely', status: claimed, source: epoch-notable-models}
