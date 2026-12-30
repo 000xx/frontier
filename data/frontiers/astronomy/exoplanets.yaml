@@ -34,7 +34,7 @@ series:
   label: Cumulative confirmed planets by discovery year
 update:
   cadence: monthly
-  last_checked: '2026-12-23'
+  last_checked: '2026-12-30'
   notes: 'Observations are dated totals from the archive news log (2024news, 2025news and the 2026 news page) and the
     counts page. The counts page carries no date, so its value is recorded on the retrieval date. The yearly series
     (planets by discovery year, and their running total) were read from the archive TAP service on 2026-11-09. Both the
