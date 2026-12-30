@@ -39,7 +39,7 @@ series:
   label: Under high pressure
 update:
   cadence: quarterly
-  last_checked: '2026-11-09'
+  last_checked: '2026-12-30'
   notes: 'Coverage starts in 1986; earlier records (metals and alloys) are not yet added, and the bismuth cuprate
     step of 1988 is missing because no dated source was read for it. Open points for the owner: (1) the 2026 value
     of 151 K was measured at ambient pressure on a sample first squeezed and then released ("pressure quench").
@@ -52,7 +52,12 @@ update:
     190 GPa) and Drozdov et al. (December 2018, 250 K at 170 GPa) are independent groups reporting the same
     compound; both are kept as peer_reviewed. (5) The La-Sc-H result (onset 271-298 K at 195-266 GPa) is a
     preprint, so claimed. Its group published a theory follow-up in Phys. Rev. B in September 2026, and an
-    attempt by another group to make the compound (arXiv:2605.29985) did not succeed. (6) The two Dias papers
+    attempt by another group to make the compound (arXiv:2605.29985) did not succeed. On 16 December 2026 Nature
+    published three La-Sc-H papers at once: one from the Max Planck Institutes in Hamburg and Mainz (onset close
+    to 270 K, added as a record entry from the institutes'' release) and two from separate groups at Jilin
+    University. The two Jilin papers were not opened, so the 298 K entry is still claimed, and whether either
+    is the published version of the 2025 preprint is not checked. The Max Planck result is independent but
+    lower (about 270 K, not 298 K), so it does not confirm the 298 K figure. (6) The two Dias papers
     gave their temperatures as 59 °F (2020) and 21 °C (2023); these are converted to 288 K and 294 K.'
 sources:
 - id: deng-2026-pqp
@@ -146,6 +151,15 @@ sources:
     Wang et al., Phys. Rev. B 114, 154501 (2026)
   url: https://physics.aps.org/articles/v19/s109
   kind: news
+- id: mpi-2026-lasch
+  name: Max Planck Institute for the Structure and Dynamics of Matter and Max Planck Institute for Chemistry,
+    "Superconductivity at Frosty Temperatures" (release, 16 December 2026), on F. Du, C. M. Guo et al.,
+    "Evidence for superconductivity onset close to 270 K in pressurized ternary La-Sc-H", Nature (2026), DOI
+    10.1038/s41586-026-11367-w
+  url: https://www.research-in-germany.org/idw-news/en_US/2026/12/2026-12-16_Superconductivity_at_Frosty_Temperatures
+  kind: press
+  notes: The Nature paper itself was not opened. The release gives the pressure as about 2.5 million
+    atmospheres and mentions two simultaneous Nature papers from Chinese groups.
 - id: semenok-2026
   name: D. V. Semenok et al., "Stability Analysis of Superconductivity in P6/mmm-LaSc2H24 and its Experimental
     Reproducibility from La-Sc Alloys", arXiv:2605.29985
@@ -252,7 +266,19 @@ records:
   source: song-2025-lasch
   note: Preprint. An outside expert quoted by Physics World called the zero resistance and field suppression
     strong evidence but the X-ray structure work incomplete. A 2026 attempt by another group to make the
-    compound did not succeed.
+    compound did not succeed. Three groups published La-Sc-H in Nature on 16 December 2026; see the 2026-12-16
+    entry and the update notes.
+- date: '2026-12-16'
+  value: 270
+  series: high-pressure
+  holder: F. Du, C. M. Guo, P. Moll et al., Max Planck Institutes (Hamburg and Mainz)
+  conditions: La-Sc-H in a diamond anvil cell at about 2.5 million atmospheres; onset close to 270 K (paper title)
+  status: peer_reviewed
+  source: mpi-2026-lasch
+  note: Not above the 298 K claim, but a group independent of the Jilin teams finding superconductivity near
+    270 K in the same system. Evidence is resistance and its suppression by magnetic field; no Meissner
+    measurement is reported, and the crystal structure is still unresolved. The release also says "as high as
+    about minus ten degrees Celsius", which does not match the title exactly; the title value is used.
 events:
 - date: '2015-06-26'
   kind: paper
@@ -284,4 +310,11 @@ events:
   why_it_matters: The 298 K claim has not yet been reproduced elsewhere, which is what would move it from
     claimed to confirmed.
   url: https://papers.cool/arxiv/2605.29985
+- date: '2026-12-16'
+  kind: paper
+  title: Three groups report La-Sc-H superconductivity near 270 K in Nature
+  why_it_matters: A team in Germany and two in China, publishing together, all see superconductivity in the
+    lanthanum-scandium hydride close to the freezing point of water. This is the first refereed support for the
+    system, though still at enormous pressure and below the 298 K preprint claim.
+  url: https://www.research-in-germany.org/idw-news/en_US/2026/12/2026-12-16_Superconductivity_at_Frosty_Temperatures
 reading: []
