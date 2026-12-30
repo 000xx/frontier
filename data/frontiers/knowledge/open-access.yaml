@@ -28,7 +28,7 @@ series:
   label: Articles
 update:
   cadence: yearly
-  last_checked: '2026-12-23'
+  last_checked: '2026-12-30'
   notes: 'Observations come from OpenAlex, one query per publication year, with type article grouped by open_access.is_oa.
     The fetcher adds new years and updates the last three full years; older years are not rewritten, and any change to
     them is written to the run log only. Still to add: a reading list, and an open-access licence check of OpenAlex''s
