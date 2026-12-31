@@ -25,7 +25,7 @@ chart:
   primary: problem-list
 update:
   cadence: weekly
-  last_checked: '2026-12-30'
+  last_checked: '2026-12-31'
   notes: Items come from scripts/import_erdos_problems.py. AI involvement comes from the AI-contributions
     wiki, which was frozen on 2026-06-30, so later AI contributions are not marked. Deliberately no solved
     count or count-over-time series, at the request implied by erdosproblems.com's 2026-10-06 change;
@@ -848,7 +848,7 @@ items:
   label: Problem 98
   group: geometry
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/98
   source: erdos-database
 - id: '99'
@@ -1703,7 +1703,7 @@ items:
   label: Problem 212
   group: geometry
   status: done
-  status_detail: disproved
+  status_detail: disproved (Lean)
   url: https://www.erdosproblems.com/212
   source: erdos-database
 - id: '213'
@@ -2942,7 +2942,7 @@ items:
   label: Problem 373
   group: number theory
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/373
   source: erdos-database
 - id: '374'
@@ -3455,7 +3455,7 @@ items:
   label: Problem 439
   group: number theory
   status: done
-  status_detail: proved
+  status_detail: proved (Lean)
   url: https://www.erdosproblems.com/439
   source: erdos-database
 - id: '440'
@@ -5104,7 +5104,7 @@ items:
   label: Problem 654
   group: geometry
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   ai_involvement: primary
   url: https://www.erdosproblems.com/654
   source: erdos-database
@@ -5128,7 +5128,7 @@ items:
   label: Problem 657
   group: geometry
   status: open
-  status_detail: open
+  status_detail: open (Lean)
   url: https://www.erdosproblems.com/657
   source: erdos-database
 - id: '658'
@@ -8390,7 +8390,7 @@ items:
   label: Problem 1081
   group: number theory
   status: done
-  status_detail: disproved
+  status_detail: disproved (Lean)
   url: https://www.erdosproblems.com/1081
   source: erdos-database
 - id: '1082'
